@@ -1,0 +1,5 @@
+model,score,pass_at_1,pass_hat_2,pass_hat_3,pass_hat_6,pass_at_6,task1,task2,task3,avg_sec,median_sec,avg_messages,convs_with_tool_names,clean_convs,aborted_runs
+Kimi k3.1 Pro,100,1.0,1.0,1.0,1.0,1.0,6/6,6/6,6/6,36,34,27,18,0,0
+DeepSeek v4.1 Flash,94,0.944,0.889,0.833,0.667,1.0,6/6,6/6,5/6,17,17,27,9,7,0
+GLM 5.3,100,1.0,1.0,1.0,1.0,1.0,6/6,6/6,6/6,17,16,24,15,3,0
+MiniMax m3.1 Flash,100,1.0,1.0,1.0,1.0,1.0,6/6,6/6,6/6,20,20,28,17,1,0
