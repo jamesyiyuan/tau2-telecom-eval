@@ -1,8 +1,8 @@
 # Four LLMs as telecom support agents: a τ²-bench evaluation
 
-I ran Sierra's [τ²-bench](https://github.com/sierra-research/tau2-bench) on four models from Ollama Cloud, playing a telecom tech-support agent: Kimi k3.1 Pro, DeepSeek v4.1 Flash, GLM 5.3 and MiniMax m3.1 Flash. That was 72 simulated conversations: 3 telecom tasks × 6 trials × 4 models. Then I read the transcripts.
+I ran Sierra's [τ²-bench](https://github.com/sierra-research/tau2-bench) on four models from Ollama Cloud, playing a telecom tech-support agent: Kimi k3.1 Pro, DeepSeek v4.1 Flash, GLM 5.3, and MiniMax m3.1 Flash. That was 72 simulated conversations: 3 telecom tasks × 6 trials × 4 models. Then I read the transcripts.
 
-This is the follow-up to my [airline evaluation](https://github.com/jamesyiyuan/tau2-airline-eval). Telecom is τ²-bench's "dual-control" domain: the customer has a simulated phone, and the agent has to talk them through every check and setting change. This time the customer was played by OpenAI gpt-4.1, τ²-bench's default simulator, so no model under test also played the customer.
+This is the follow-up to my [airline evaluation](https://github.com/jamesyiyuan/tau2-airline-eval). Telecom is τ²-bench's "dual-control" domain: the customer has a simulated phone, and the agent has to talk them through every check and setting change. This time the customer was played by OpenAI GPT-4.1, τ²-bench's default simulator, so no model under test also played the customer.
 
 ## Results
 
